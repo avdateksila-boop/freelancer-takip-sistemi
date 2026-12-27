@@ -1,0 +1,167 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ui version="4.0">
+ <class>OdemeDialog</class>
+ <widget class="QDialog" name="OdemeDialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>620</width>
+    <height>480</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Ödemeler</string>
+  </property>
+  <layout class="QVBoxLayout" name="ana_duzen" stretch="0,0,0,1">
+   <property name="spacing">
+    <number>12</number>
+   </property>
+   <property name="leftMargin">
+    <number>16</number>
+   </property>
+   <property name="topMargin">
+    <number>16</number>
+   </property>
+   <property name="rightMargin">
+    <number>16</number>
+   </property>
+   <property name="bottomMargin">
+    <number>16</number>
+   </property>
+   <item>
+    <widget class="QLabel" name="lbl_ozet">
+     <property name="rol" stdset="0">
+      <string>ozet</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <layout class="QFormLayout" name="form_duzeni">
+     <item row="0" column="0">
+      <widget class="QLabel" name="lbl_tutar">
+       <property name="text">
+        <string>Tutar (TL):</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="1">
+      <widget class="QLineEdit" name="txt_tutar" />
+     </item>
+     <item row="1" column="0">
+      <widget class="QLabel" name="lbl_tarih">
+       <property name="text">
+        <string>Ödeme Tarihi:</string>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="1">
+      <widget class="QDateEdit" name="dt_tarih">
+       <property name="displayFormat">
+        <string>dd.MM.yyyy</string>
+       </property>
+       <property name="calendarPopup">
+        <bool>true</bool>
+       </property>
+      </widget>
+     </item>
+     <item row="2" column="0">
+      <widget class="QLabel" name="lbl_durum">
+       <property name="text">
+        <string>Durum:</string>
+       </property>
+      </widget>
+     </item>
+     <item row="2" column="1">
+      <widget class="QComboBox" name="cmb_durum" />
+     </item>
+    </layout>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="buton_duzeni">
+     <property name="spacing">
+      <number>8</number>
+     </property>
+     <item>
+      <widget class="QPushButton" name="btn_ekle">
+       <property name="rol" stdset="0">
+        <string>birincil</string>
+       </property>
+       <property name="text">
+        <string>Ödeme Ekle</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btn_odendi">
+       <property name="text">
+        <string>Ödendi Olarak İşaretle</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btn_sil">
+       <property name="rol" stdset="0">
+        <string>tehlike</string>
+       </property>
+       <property name="text">
+        <string>Seçileni Sil</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btn_kapat">
+       <property name="text">
+        <string>Kapat</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QTableWidget" name="tablo">
+     <property name="editTriggers">
+      <set>QAbstractItemView::NoEditTriggers</set>
+     </property>
+     <property name="alternatingRowColors">
+      <bool>true</bool>
+     </property>
+     <property name="showGrid">
+      <bool>false</bool>
+     </property>
+     <property name="selectionMode">
+      <enum>QAbstractItemView::SingleSelection</enum>
+     </property>
+     <property name="selectionBehavior">
+      <enum>QAbstractItemView::SelectRows</enum>
+     </property>
+     <attribute name="verticalHeaderVisible">
+      <bool>false</bool>
+     </attribute>
+     <column>
+      <property name="text">
+       <string>ID</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>Tutar (TL)</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>Tarih</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>Durum</string>
+      </property>
+     </column>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources />
+ <connections />
+</ui>

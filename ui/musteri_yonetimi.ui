@@ -1,0 +1,185 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ui version="4.0">
+ <class>MusteriEkrani</class>
+ <widget class="QWidget" name="MusteriEkrani">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>900</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Müşteri Yönetimi</string>
+  </property>
+  <layout class="QVBoxLayout" name="ana_duzen" stretch="0,0,0,0,1">
+   <property name="spacing">
+    <number>12</number>
+   </property>
+   <property name="leftMargin">
+    <number>16</number>
+   </property>
+   <property name="topMargin">
+    <number>16</number>
+   </property>
+   <property name="rightMargin">
+    <number>16</number>
+   </property>
+   <property name="bottomMargin">
+    <number>16</number>
+   </property>
+   <item>
+    <widget class="QLabel" name="lbl_baslik">
+     <property name="rol" stdset="0">
+      <string>baslik</string>
+     </property>
+     <property name="text">
+      <string>Müşteri Yönetimi</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLineEdit" name="txt_arama">
+     <property name="placeholderText">
+      <string>Ada göre ara...</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <layout class="QFormLayout" name="form_duzeni">
+     <item row="0" column="0">
+      <widget class="QLabel" name="lbl_ad_soyad">
+       <property name="text">
+        <string>Ad Soyad:</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="1">
+      <widget class="QLineEdit" name="txt_ad_soyad" />
+     </item>
+     <item row="1" column="0">
+      <widget class="QLabel" name="lbl_sirket">
+       <property name="text">
+        <string>Şirket:</string>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="1">
+      <widget class="QLineEdit" name="txt_sirket" />
+     </item>
+     <item row="2" column="0">
+      <widget class="QLabel" name="lbl_telefon">
+       <property name="text">
+        <string>Telefon:</string>
+       </property>
+      </widget>
+     </item>
+     <item row="2" column="1">
+      <widget class="QLineEdit" name="txt_telefon" />
+     </item>
+     <item row="3" column="0">
+      <widget class="QLabel" name="lbl_eposta">
+       <property name="text">
+        <string>E-posta:</string>
+       </property>
+      </widget>
+     </item>
+     <item row="3" column="1">
+      <widget class="QLineEdit" name="txt_eposta" />
+     </item>
+    </layout>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="buton_duzeni">
+     <property name="spacing">
+      <number>8</number>
+     </property>
+     <item>
+      <widget class="QPushButton" name="btn_ekle">
+       <property name="rol" stdset="0">
+        <string>birincil</string>
+       </property>
+       <property name="text">
+        <string>Müşteri Ekle</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btn_guncelle">
+       <property name="text">
+        <string>Güncelle</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btn_sil">
+       <property name="rol" stdset="0">
+        <string>tehlike</string>
+       </property>
+       <property name="text">
+        <string>Seçileni Sil</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btn_temizle">
+       <property name="text">
+        <string>Formu Temizle</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QTableWidget" name="tablo">
+     <property name="editTriggers">
+      <set>QAbstractItemView::NoEditTriggers</set>
+     </property>
+     <property name="alternatingRowColors">
+      <bool>true</bool>
+     </property>
+     <property name="showGrid">
+      <bool>false</bool>
+     </property>
+     <property name="selectionMode">
+      <enum>QAbstractItemView::SingleSelection</enum>
+     </property>
+     <property name="selectionBehavior">
+      <enum>QAbstractItemView::SelectRows</enum>
+     </property>
+     <attribute name="verticalHeaderVisible">
+      <bool>false</bool>
+     </attribute>
+     <column>
+      <property name="text">
+       <string>ID</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>Ad Soyad</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>Şirket</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>Telefon</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>E-posta</string>
+      </property>
+     </column>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources />
+ <connections />
+</ui>

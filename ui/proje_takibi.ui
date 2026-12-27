@@ -1,0 +1,248 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ui version="4.0">
+ <class>ProjeEkrani</class>
+ <widget class="QWidget" name="ProjeEkrani">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1000</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Proje ve İş Takibi</string>
+  </property>
+  <layout class="QVBoxLayout" name="ana_duzen" stretch="0,0,0,0,1">
+   <property name="spacing">
+    <number>12</number>
+   </property>
+   <property name="leftMargin">
+    <number>16</number>
+   </property>
+   <property name="topMargin">
+    <number>16</number>
+   </property>
+   <property name="rightMargin">
+    <number>16</number>
+   </property>
+   <property name="bottomMargin">
+    <number>16</number>
+   </property>
+   <item>
+    <widget class="QLabel" name="lbl_baslik">
+     <property name="rol" stdset="0">
+      <string>baslik</string>
+     </property>
+     <property name="text">
+      <string>Proje ve İş Takibi</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <layout class="QFormLayout" name="form_duzeni">
+     <item row="0" column="0">
+      <widget class="QLabel" name="lbl_proje_adi">
+       <property name="text">
+        <string>Proje Adı:</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="1">
+      <widget class="QLineEdit" name="txt_proje_adi" />
+     </item>
+     <item row="1" column="0">
+      <widget class="QLabel" name="lbl_musteri">
+       <property name="text">
+        <string>Müşteri:</string>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="1">
+      <widget class="QComboBox" name="cmb_musteri" />
+     </item>
+     <item row="2" column="0">
+      <widget class="QLabel" name="lbl_butce">
+       <property name="text">
+        <string>Bütçe (TL):</string>
+       </property>
+      </widget>
+     </item>
+     <item row="2" column="1">
+      <widget class="QLineEdit" name="txt_butce" />
+     </item>
+     <item row="3" column="0">
+      <widget class="QLabel" name="lbl_teslim">
+       <property name="text">
+        <string>Teslim Tarihi:</string>
+       </property>
+      </widget>
+     </item>
+     <item row="3" column="1">
+      <widget class="QDateEdit" name="dt_teslim">
+       <property name="displayFormat">
+        <string>dd.MM.yyyy</string>
+       </property>
+       <property name="calendarPopup">
+        <bool>true</bool>
+       </property>
+      </widget>
+     </item>
+     <item row="4" column="0">
+      <widget class="QLabel" name="lbl_durum">
+       <property name="text">
+        <string>Durum:</string>
+       </property>
+      </widget>
+     </item>
+     <item row="4" column="1">
+      <widget class="QComboBox" name="cmb_durum" />
+     </item>
+    </layout>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="buton_duzeni">
+     <property name="spacing">
+      <number>8</number>
+     </property>
+     <item>
+      <widget class="QPushButton" name="btn_olustur">
+       <property name="rol" stdset="0">
+        <string>birincil</string>
+       </property>
+       <property name="text">
+        <string>Proje Oluştur</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btn_guncelle">
+       <property name="text">
+        <string>Bilgileri Güncelle</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btn_sil">
+       <property name="rol" stdset="0">
+        <string>tehlike</string>
+       </property>
+       <property name="text">
+        <string>Sil</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btn_odemeler">
+       <property name="text">
+        <string>Ödemeler</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btn_temizle">
+       <property name="text">
+        <string>Formu Temizle</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="filtre_duzeni" stretch="2,0,1,0,1">
+     <item>
+      <widget class="QLineEdit" name="txt_arama">
+       <property name="placeholderText">
+        <string>Proje veya müşteri adına göre ara...</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QLabel" name="lbl_filtre_durum">
+       <property name="text">
+        <string>Durum:</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QComboBox" name="cmb_filtre_durum" />
+     </item>
+     <item>
+      <widget class="QLabel" name="lbl_filtre_odeme">
+       <property name="text">
+        <string>Ödeme:</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QComboBox" name="cmb_filtre_odeme" />
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QTableWidget" name="tablo">
+     <property name="editTriggers">
+      <set>QAbstractItemView::NoEditTriggers</set>
+     </property>
+     <property name="alternatingRowColors">
+      <bool>true</bool>
+     </property>
+     <property name="showGrid">
+      <bool>false</bool>
+     </property>
+     <property name="selectionMode">
+      <enum>QAbstractItemView::SingleSelection</enum>
+     </property>
+     <property name="selectionBehavior">
+      <enum>QAbstractItemView::SelectRows</enum>
+     </property>
+     <attribute name="verticalHeaderVisible">
+      <bool>false</bool>
+     </attribute>
+     <column>
+      <property name="text">
+       <string>ID</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>Proje</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>Müşteri</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>Bütçe (TL)</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>Ödenen (TL)</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>Teslim Tarihi</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>Durum</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>Ödeme</string>
+      </property>
+     </column>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources />
+ <connections />
+</ui>

@@ -1,0 +1,247 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ui version="4.0">
+ <class>AnaPanel</class>
+ <widget class="QWidget" name="AnaPanel">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1000</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Ana Panel</string>
+  </property>
+  <layout class="QVBoxLayout" name="ana_duzen" stretch="0,0,0,1">
+   <property name="spacing">
+    <number>12</number>
+   </property>
+   <property name="leftMargin">
+    <number>16</number>
+   </property>
+   <property name="topMargin">
+    <number>16</number>
+   </property>
+   <property name="rightMargin">
+    <number>16</number>
+   </property>
+   <property name="bottomMargin">
+    <number>16</number>
+   </property>
+   <item>
+    <widget class="QLabel" name="lbl_baslik">
+     <property name="rol" stdset="0">
+      <string>baslik</string>
+     </property>
+     <property name="text">
+      <string>Freelancer Takip Sistemi - Ana Panel</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="kart_duzeni">
+     <property name="spacing">
+      <number>12</number>
+     </property>
+     <item>
+      <widget class="QFrame" name="kart_toplam_musteri">
+       <property name="kart" stdset="0">
+        <string>evet</string>
+       </property>
+       <layout class="QVBoxLayout" name="kart_toplam_musteri_duzen">
+        <item>
+         <widget class="QLabel" name="lbl_toplam_musteri_baslik">
+          <property name="rol" stdset="0">
+           <string>kart_baslik</string>
+          </property>
+          <property name="text">
+           <string>Toplam Müşteri</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="lbl_toplam_musteri">
+          <property name="rol" stdset="0">
+           <string>kart_deger</string>
+          </property>
+          <property name="text">
+           <string>-</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </item>
+     <item>
+      <widget class="QFrame" name="kart_aktif_proje">
+       <property name="kart" stdset="0">
+        <string>evet</string>
+       </property>
+       <layout class="QVBoxLayout" name="kart_aktif_proje_duzen">
+        <item>
+         <widget class="QLabel" name="lbl_aktif_proje_baslik">
+          <property name="rol" stdset="0">
+           <string>kart_baslik</string>
+          </property>
+          <property name="text">
+           <string>Aktif Proje</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="lbl_aktif_proje">
+          <property name="rol" stdset="0">
+           <string>kart_deger</string>
+          </property>
+          <property name="text">
+           <string>-</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </item>
+     <item>
+      <widget class="QFrame" name="kart_bu_ay_kazanc">
+       <property name="kart" stdset="0">
+        <string>evet</string>
+       </property>
+       <layout class="QVBoxLayout" name="kart_bu_ay_kazanc_duzen">
+        <item>
+         <widget class="QLabel" name="lbl_bu_ay_kazanc_baslik">
+          <property name="rol" stdset="0">
+           <string>kart_baslik</string>
+          </property>
+          <property name="text">
+           <string>Bu Ay Kazanç</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="lbl_bu_ay_kazanc">
+          <property name="rol" stdset="0">
+           <string>kart_deger</string>
+          </property>
+          <property name="text">
+           <string>-</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </item>
+     <item>
+      <widget class="QFrame" name="kart_toplam_kazanc">
+       <property name="kart" stdset="0">
+        <string>evet</string>
+       </property>
+       <layout class="QVBoxLayout" name="kart_toplam_kazanc_duzen">
+        <item>
+         <widget class="QLabel" name="lbl_toplam_kazanc_baslik">
+          <property name="rol" stdset="0">
+           <string>kart_baslik</string>
+          </property>
+          <property name="text">
+           <string>Toplam Kazanç</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="lbl_toplam_kazanc">
+          <property name="rol" stdset="0">
+           <string>kart_deger</string>
+          </property>
+          <property name="text">
+           <string>-</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </item>
+     <item>
+      <widget class="QFrame" name="kart_yaklasan_teslim">
+       <property name="kart" stdset="0">
+        <string>evet</string>
+       </property>
+       <layout class="QVBoxLayout" name="kart_yaklasan_teslim_duzen">
+        <item>
+         <widget class="QLabel" name="lbl_yaklasan_teslim_baslik">
+          <property name="rol" stdset="0">
+           <string>kart_baslik</string>
+          </property>
+          <property name="text">
+           <string>Yaklaşan Teslim (3 gün)</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="lbl_yaklasan_teslim">
+          <property name="rol" stdset="0">
+           <string>kart_deger</string>
+          </property>
+          <property name="text">
+           <string>-</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QLabel" name="lbl_son_projeler">
+     <property name="rol" stdset="0">
+      <string>liste_baslik</string>
+     </property>
+     <property name="text">
+      <string>Son eklenen projeler:</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QTableWidget" name="tablo">
+     <property name="editTriggers">
+      <set>QAbstractItemView::NoEditTriggers</set>
+     </property>
+     <property name="alternatingRowColors">
+      <bool>true</bool>
+     </property>
+     <property name="showGrid">
+      <bool>false</bool>
+     </property>
+     <property name="selectionMode">
+      <enum>QAbstractItemView::NoSelection</enum>
+     </property>
+     <attribute name="verticalHeaderVisible">
+      <bool>false</bool>
+     </attribute>
+     <column>
+      <property name="text">
+       <string>Proje Adı</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>Müşteri</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>Teslim Tarihi</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>Durum</string>
+      </property>
+     </column>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources />
+ <connections />
+</ui>
